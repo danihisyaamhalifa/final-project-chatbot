@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PharmaBot - Asisten Obat & Penyakit</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="chat-container">
+        <div class="chat-header">
+            💊 PharmaBot - Asisten Obat & Penyakit
+            <div class="chat-subtitle">Tanyakan seputar obat dan penyakit</div>
+        </div>
+        
+        <!-- Saran topik -->
+        <div class="suggestions" id="suggestions">
+            <div class="suggestion-chip" data-topic="Dosis paracetamol untuk dewasa">Dosis Paracetamol</div>
+            <div class="suggestion-chip" data-topic="Gejala diabetes tipe 2">Gejala Diabetes</div>
+            <div class="suggestion-chip" data-topic="Efek samping amoxicillin">Efek Amoxicillin</div>
+            <div class="suggestion-chip" data-topic="Obat flu yang aman untuk ibu hamil">Obat Flu Hamil</div>
+        </div>
+        
+        <div class="chat-box" id="chat-box">
+            <!-- Pesan akan muncul di sini -->
+        </div>
+        
+        <form class="chat-form" id="chat-form">
+            <input 
+                type="text" 
+                id="user-input" 
+                placeholder="Tanyakan tentang obat atau penyakit..." 
+                autocomplete="off"
+            >
+            <button type="submit">🔍 Tanya</button>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
